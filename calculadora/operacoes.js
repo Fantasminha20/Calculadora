@@ -19,4 +19,11 @@ function dividir(n1, n2){
     return res
 }
 
-export {somar, subtrair, multiplicar, dividir}
+function potencia(n1, n2){
+    let res = n1 ** n2
+    return res
+
+}
+
+
+export {somar, subtrair, multiplicar, dividir, potencia}
